@@ -1,0 +1,17 @@
+{
+  "name": "ajaia-doc-editor-backend",
+  "version": "1.0.0",
+  "type": "module",
+  "scripts": {
+    "start": "node src/server.js",
+    "dev": "node --watch src/server.js",
+    "test": "node --test test/documents.test.js"
+  },
+  "dependencies": {
+    "express": "^4.21.2",
+    "mammoth": "^1.13.1"
+  },
+  "engines": {
+    "node": ">=22"
+  }
+}
